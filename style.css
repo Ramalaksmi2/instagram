@@ -1,0 +1,145 @@
+.container {
+    border: 5px solid;
+    height: 550px;
+    width: 450px;
+    border-radius: 50px;
+    margin-left: 500px;
+    overflow: scroll;
+    scrollbar-width: none; /* hide scrollbar (Firefox) */
+}
+
+/* Hide scrollbar but allow scrolling */
+.container::-webkit-scrollbar {
+    display: none;
+}
+
+/* HEADER */
+.header {
+     display: flex;
+    align-items: center;
+    justify-content: space-between;            /* Space between arrow, image, and name */
+    height: 60px;
+    width: 450px;
+    border-radius: 40px 40px 0 0;
+    font-size: 20px;
+    background-color: lightgray;
+    position: fixed;
+    padding: 0 15px;               /* space inside header */
+    box-sizing: border-box;
+}
+
+.header svg {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Profile image in header */
+.a1 {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+/* Username text */
+h6 {
+    font-size: 18px;
+    margin: 0;   /* remove default browser margin */
+}
+
+/* BIG PROFILE IMAGE */
+.image img {
+    margin-top: 80px;  /* push down below header */
+    border-radius: 100px;
+    width: 30%;
+    margin-left: 155px;
+}
+
+/* Profile name under big picture */
+.image h3 {
+    margin-left: 180px;
+}
+.chat-area {
+    margin-top: 20px;
+    padding: 10px;
+    padding-bottom: 70px;  /* leave space for input */
+    overflow-y: auto;
+    height: 380px; /* adjust if needed */
+}
+
+/* Hide scrollbar inside chat */
+.chat-area::-webkit-scrollbar {
+    display: none;
+}
+.chat-area {
+    scrollbar-width: none; /* Firefox */
+}
+
+/* Date separator */
+.chat-area .date {
+    text-align: center;
+    font-size: 14px;
+    color: gray;
+    margin: 15px 0;
+}
+
+/* Messages */
+.message {
+    max-width: 70%;
+    padding: 10px 14px;
+    margin: 6px;
+    border-radius: 15px;
+    font-size: 15px;
+    display: inline-block;
+    line-height: 1.4;
+}
+.message.left {
+    background-color: #f1f0f0;
+    color: #000;
+    border-top-left-radius: 0;
+    float: left;
+    clear: both;
+}
+.message.right {
+    background-color: #0084ff;
+    color: #fff;
+    border-top-right-radius: 0;
+    float: right;
+    clear: both;
+}
+
+/* Chat images */
+.img-msg img {
+    max-width: 200px;
+    border-radius: 12px;
+    display: block;
+}
+
+/* Footer input */
+.chat-footer {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding: 8px 12px;
+  border-top: 1px solid #ddd;
+  border-radius: 0 0 40px 40px;
+}
+
+.chat-footer input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 10px 14px;
+  margin: 0 8px;
+  border-radius: 25px;
+  background: #f1f0f0;
+  font-size: 14px;
+}
+
+.chat-footer i {
+  font-size: 20px;
+  color: #666;
+  cursor: pointer;
+  margin: 0 5px;
+}
+
+
